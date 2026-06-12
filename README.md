@@ -24,6 +24,9 @@ The SOC Automation Lab project aimed to establish a controlled environment for s
 - Telemetry generation tools to create realistic network traffic and attack scenarios.
 
 ## Steps
+<img width="598" height="412" alt="Screenshot 2026-06-12 160717" src="https://github.com/user-attachments/assets/1b27c907-baaf-4eba-a95a-984c409773fa" />
+
+creating alert with web-hook redirecting information to n8n.
 <img width="1525" height="805" alt="Screenshot 2026-06-11 044701" src="https://github.com/user-attachments/assets/608b9a1c-56f1-4501-8139-1d5306e4a7bf" />
 N8N workflow showing how the entire SOAR connection is build.
 <img width="1771" height="827" alt="Screenshot 2026-06-11 044727" src="https://github.com/user-attachments/assets/fcb015eb-5cb1-4a94-a6d6-3e2c231a5c97" />
